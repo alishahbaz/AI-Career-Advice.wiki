@@ -75,4 +75,4 @@ Examples mentioned include Claude Code, OpenAI Codex, and Gemini 3, but the broa
 
 The opportunity is not only “AI is useful.” The opportunity is that **you can now build more, faster, and with less infrastructure than before.**
 
-[← Home](README) | [Next: Build Responsibly](Build-Responsibly)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Build Responsibly](Build-Responsibly)
