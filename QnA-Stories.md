@@ -114,4 +114,4 @@ AI superpowers are not only for technical people.
 
 The best AI stories are not only about models. They are about people using tools to solve real problems.
 
-[← Home](/README) | [Next: Glossary](/Glossary)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Glossary](Glossary)
