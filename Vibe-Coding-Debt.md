@@ -107,4 +107,4 @@ A good financier manages debt. A good engineer manages technical debt.
 
 AI-generated code can accelerate you, but only if you manage the debt it creates.
 
-[← Home](/README) | [Next: Hype & Signal-Noise](/Hype-Signal-Noise)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Hype & Signal-Noise](Hype-Signal-Noise)
