@@ -129,4 +129,4 @@ Improve continuously
 
 Production AI requires **business focus, risk awareness, responsible design, and continuous learning.**
 
-[← Home](/README) | [Next: Vibe Coding & Technical Debt](/Vibe-Coding-Debt)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Vibe Coding & Technical Debt](Vibe-Coding-Debt)
