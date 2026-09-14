@@ -66,4 +66,4 @@ Before judging a project, ask:
 
 **Build lots of responsible things.** The best career preparation is often not waiting, but making evidence that you can ship.
 
-[← Home](/README) | [Next: Product-Maker](/Product-Maker)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Product-Maker](/Product-Maker)
