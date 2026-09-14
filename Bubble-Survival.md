@@ -110,4 +110,4 @@ People who understand users can pivot more easily when trends change.
 
 If a bubble comes, people who build real value, understand business, and diversify skills are more likely to survive and thrive.
 
-[← Home](/README) | [Next: Interview Advice](/Interview-Advice)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Interview Advice](Interview-Advice)
