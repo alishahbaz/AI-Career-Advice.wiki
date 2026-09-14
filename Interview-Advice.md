@@ -111,4 +111,4 @@ You can be confident and collaborative at the same time.
 
 You need to be technically strong **and** pleasant to work with. Confidence without collaboration can cost you the job.
 
-[← Home](/README) | [Next: Q&A Stories](/QnA-Stories)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Q&A Stories](QnA-Stories)
