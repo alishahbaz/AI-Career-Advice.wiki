@@ -22,12 +22,6 @@ AI Career Leverage
   └─ Judgment: filter hype, avoid bad technical debt, ship responsibly
 ```
 
-## Speakers
-
-| Person | Perspective |
-|---|---|
-| Andrew | Stanford / AI leadership view: golden age of AI, product-making, networks, responsibility, building fast. |
-| Lawrence Moroni | Industry view: job market, interviews, production focus, technical debt, hype, agents, small AI, bubbles. |
 
 ## Core Messages
 
