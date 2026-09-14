@@ -43,29 +43,29 @@ AI Career Leverage
 
 | Page | Best For |
 |---|---|
-| [Golden Age of AI](/Golden-Age) | Why now is a strong moment to build. |
-| [Build Responsibly](/Build-Responsibly) | How to start building with permission and responsibility. |
-| [Product-Maker](/Product-Maker) | Why product thinking is becoming critical. |
-| [People & Networks](/People-Networks) | How to choose teams, mentors, and communities. |
-| [Job Market Reality Check](/Job-Market) | What the AI job market looks like now. |
-| [Three Pillars](/Three-Pillars) | Depth, business focus, and delivery. |
-| [Production & Responsible AI](/Production-Responsible-AI) | Production, risk, and responsibility. |
-| [Vibe Coding & Technical Debt](/Vibe-Coding-Debt) | Managing AI-generated code responsibly. |
-| [Hype & Signal-Noise](/Hype-Signal-Noise) | How to filter hype and become a trusted adviser. |
-| [Agentic AI](/Agentic-AI) | How agent workflows actually work. |
-| [Small AI & Local Models](/Small-AI-Local-Models) | Small, local, self-hosted, and on-device AI. |
-| [Bubble Survival](/Bubble-Survival) | How to position your career through hype cycles. |
-| [Interview Advice](/Interview-Advice) | Practical interview lessons and attitude. |
-| [Q&A Stories](/QnA-Stories) | Short stories and Q&A highlights. |
-| [Glossary](/Glossary) | Key terms in plain language. |
-| [Action Plan](/Action-Plan) | A concrete 30/60/90 day plan. |
+| [Golden Age of AI](Golden-Age) | Why now is a strong moment to build. |
+| [Build Responsibly](Build-Responsibly) | How to start building with permission and responsibility. |
+| [Product-Maker](Product-Maker) | Why product thinking is becoming critical. |
+| [People & Networks](People-Networks) | How to choose teams, mentors, and communities. |
+| [Job Market Reality Check](Job-Market) | What the AI job market looks like now. |
+| [Three Pillars](Three-Pillars) | Depth, business focus, and delivery. |
+| [Production & Responsible AI](Production-Responsible-AI) | Production, risk, and responsibility. |
+| [Vibe Coding & Technical Debt](Vibe-Coding-Debt) | Managing AI-generated code responsibly. |
+| [Hype & Signal-Noise](Hype-Signal-Noise) | How to filter hype and become a trusted adviser. |
+| [Agentic AI](Agentic-AI) | How agent workflows actually work. |
+| [Small AI & Local Models](Small-AI-Local-Models) | Small, local, self-hosted, and on-device AI. |
+| [Bubble Survival](Bubble-Survival) | How to position your career through hype cycles. |
+| [Interview Advice](Interview-Advice) | Practical interview lessons and attitude. |
+| [Q&A Stories](QnA-Stories) | Short stories and Q&A highlights. |
+| [Glossary](Glossary) | Key terms in plain language. |
+| [Action Plan](Action-Plan) | A concrete 30/60/90 day plan. |
 
 ## How To Use This Wiki
 
-- If you are early-career: start with [Golden Age](/Golden-Age), [Build Responsibly](/Build-Responsibly), and [Action Plan](/Action-Plan).
-- If you are job hunting: read [Job Market Reality Check](/Job-Market), [Interview Advice](/Interview-Advice), and [Three Pillars](/Three-Pillars).
-- If you are building AI products: read [Product-Maker](/Product-Maker), [Vibe Coding & Technical Debt](/Vibe-Coding-Debt), and [Agentic AI](/Agentic-AI).
-- If you want strategic perspective: read [Hype & Signal-Noise](/Hype-Signal-Noise), [Small AI & Local Models](/Small-AI-Local-Models), and [Bubble Survival](/Bubble-Survival).
+- If you are early-career: start with [Golden Age](Golden-Age), [Build Responsibly](Build-Responsibly), and [Action Plan](Action-Plan).
+- If you are job hunting: read [Job Market Reality Check](Job-Market), [Interview Advice](Interview-Advice), and [Three Pillars](Three-Pillars).
+- If you are building AI products: read [Product-Maker](Product-Maker), [Vibe Coding & Technical Debt](Vibe-Coding-Debt), and [Agentic AI](Agentic-AI).
+- If you want strategic perspective: read [Hype & Signal-Noise](Hype-Signal-Noise), [Small AI & Local Models](Small-AI-Local-Models), and [Bubble Survival](Bubble-Survival).
 
 ## Ground Rules
 
