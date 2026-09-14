@@ -100,4 +100,4 @@ You stop being just another applicant. You become someone with evidence.
 
 You need **depth**, **business focus**, and **delivery**. In today’s market, you must show these, not just claim them.
 
-[← Home](/README) | [Next: Production & Responsible AI](/Production-Responsible-AI)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Production & Responsible AI](Production-Responsible-AI)
