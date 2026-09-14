@@ -80,4 +80,4 @@ Learn the production mindset.
 
 The market is tougher than it was at peak hype, but it is still full of opportunity for people who can show depth, business focus, and delivery.
 
-[← Home](/README) | [Next: Three Pillars](/Three-Pillars)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Three Pillars](Three-Pillars)
