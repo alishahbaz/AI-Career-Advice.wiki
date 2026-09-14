@@ -1,4 +1,4 @@
-[Home](/README)
+[Home](https://github.com/alishahbaz/AI-Career-Advice/wiki)
 
 ## Start Here
 
