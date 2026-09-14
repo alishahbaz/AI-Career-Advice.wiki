@@ -130,4 +130,4 @@ If you want to prepare for the small-AI side, learn:
 
 Big hosted models will keep improving. But small, local, self-hostable models will create a major parallel opportunity, especially for privacy, cost, and on-device AI.
 
-[← Home](/README) | [Next: Bubble Survival](/Bubble-Survival)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Bubble Survival](Bubble-Survival)
