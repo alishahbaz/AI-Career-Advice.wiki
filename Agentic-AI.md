@@ -156,4 +156,4 @@ Agents are useful when a task can be decomposed into steps:
 
 Agents are not magic. They are structured workflows: **intent, plan, act, reflect.**
 
-[← Home](/README) | [Next: Small AI & Local Models](/Small-AI-Local-Models)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Small AI & Local Models](Small-AI-Local-Models)
