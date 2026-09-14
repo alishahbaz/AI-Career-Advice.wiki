@@ -87,4 +87,4 @@ But if you want maximum career velocity, learning product skills can make you mo
 
 **The bottleneck is moving from “Can we build it?” to “Should we build this?”** Engineers who can answer that question well will move faster.
 
-[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: People & Networks](/People-Networks)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: People & Networks](People-Networks)
