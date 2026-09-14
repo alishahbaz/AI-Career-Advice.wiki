@@ -126,4 +126,4 @@ Once you understand the mundane mechanics, you can explain the technology to non
 
 Hype gets attention. Signal gets trust. In interviews and jobs, trust is more durable.
 
-[← Home](/README) | [Next: Agentic AI](/Agentic-AI)
+[← Home](https://github.com/alishahbaz/AI-Career-Advice/wiki) | [Next: Agentic AI](Agentic-AI)
